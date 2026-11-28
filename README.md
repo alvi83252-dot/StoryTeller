@@ -1,4 +1,4 @@
-# Fable
+# Fortune
 
 A dark, playful storytelling game for taking turns writing chapters and drawing illustrations. The frontend is a Vite + React app and can be deployed to Vercel.
 

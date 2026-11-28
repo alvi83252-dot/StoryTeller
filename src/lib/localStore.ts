@@ -105,10 +105,10 @@ export function readStore(): LocalStore {
   try {
     parsed = JSON.parse(raw)
   } catch {
-    throw new Error('Fable’s saved data could not be read. Export or clear this browser’s site data to start fresh.')
+    throw new Error('Fortune’s saved data could not be read. Export or clear this browser’s site data to start fresh.')
   }
   if (!parsed || typeof parsed !== 'object' || (parsed as { version?: number }).version !== 1) {
-    throw new Error('This browser contains an unsupported Fable data version.')
+    throw new Error('This browser contains an unsupported Fortune data version.')
   }
   return parsed as LocalStore
 }
