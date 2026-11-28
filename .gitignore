@@ -13,9 +13,7 @@ dist-ssr
 *.local
 .env
 .env.*
-!.env.example
 .vercel
-supabase/.temp
 
 # Editor directories and files
 .vscode/*
